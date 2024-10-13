@@ -41,9 +41,3 @@ TBD
 ## Live deployment
 
 You can checkout the app at XXXXXXXXXXXXXX :)
-
-
-
-Welcome to the studytutor wiki!
-
-Checkout the sidebar on the right for links!
