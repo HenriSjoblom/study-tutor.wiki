@@ -1,27 +1,46 @@
+# Methods of working
+
+Every week has a sprint. We have allocated tasks in Projects section for the sprint duration. Meeting once or twice a week discussing new changes.
+
+
+# Sprint meetings
+## Sprint 8
+
+
 wip
 
 
+## Sprint 7
 
-# H1
-
-lorem ipsum lorem ipsum lorem ipsum
-
-
-## H2
-
-lorem ipsum lorem ipsum lorem ipsum
+wip
 
 
+## Sprint 6
 
-### H3
+wip
 
-lorem ipsum lorem ipsum lorem ipsum
 
-***
+## Sprint 5
 
-***
+wip
 
-***
 
-***
-> > 
+## Sprint 4
+
+wip
+
+
+## Sprint 3
+
+wip
+
+
+## Sprint 2
+
+wip
+
+
+## Sprint 1
+
+wip
+
