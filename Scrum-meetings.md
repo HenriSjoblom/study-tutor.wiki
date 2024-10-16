@@ -69,7 +69,11 @@ wip
 [Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+3%22)
 
 ### Meeting Tuesday, 17.9.2024
+Meeting at 10-14
 
+- Fix merge issues
+- Fix issues with Supabase Auth and other misc bugs
+- Test OpenAI and Supabase routes
 - Improve flashcard UI
 - Connect flashcard frontend to backend
 - Init Husky
@@ -80,12 +84,14 @@ wip
 [Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+2%22)
 
 ### Meeting Thursday, 12.9.2024
+Meeting at 11-12
 
 - Troubleshoot issues together
 - Discuss frontend UI libraries
 
 
-### Meeting Tuesday, 9.9.2024
+### Meeting Tuesday, 10.9.2024
+Meeting at 10-14
 
 - Start working on auth with Supabase
 - Create initial layout for Flash Card -page
@@ -99,7 +105,8 @@ wip
 
 [Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+1%22)
 
-### Meeting Wednesday, 3.9.2024
+### Meeting Wednesday, 4.9.2024
+Meeting at 10-13
 
 - Decided technologies
 - Setup GitHub repo, Wiki, Projects
@@ -107,7 +114,8 @@ wip
 - Create OpenAI account, get API key
 
 
-### Meeting Tuesday, 2.9.2024
+### Meeting Tuesday, 3.9.2024
+Meeting at 11-14
 
 - Formed teams
 - Setup communication
