@@ -5,6 +5,10 @@ Study tutor is a software for students and everyone who wants to learn new skill
 
 # Ways of working
 
+Main branch is secured and cannot be pushed to directly. Every change has to go through a pull requests, where building and linting is done. After those pass, one person does a through code review and provides feedback and suggests changes if necessary. Pull request descriptions are detailed and if there's a questionable solution, it's explained why it was done like that and why some other way didn't work.
+
+Transparency between team members is critical. The project will fail if a team member over-promises and under-delivers. It is preferred to under-promise and over-deliver. Stuff happens in real life, delays are expected and perfectly fine.
+
 Project leader is Kristian Kähkönen. Project leader's responsibility is to make the project a success. These include managing weekly meetings, helping with issues know what everybody is doing and when and et cetera. Project leader also gives constructive feedback during code review and suggests improvements.
 
 Definition of success, final product:
@@ -13,9 +17,7 @@ Definition of success, final product:
 - Has great performance
 - Has through documentation.
 
-In addition to these, it's important everybody has learned something new since this is a school project. 
-
-The project is going to be a polished full stack application, our team won't just go at the minimum requirements for the course. We are targeting for the maximum grade. Communication is done via Microsoft Teams. Meeting once or twice a week. 
+In addition to these, it's important everybody has learned something new since this is a school project. The project is going to be a polished full stack application, our team won't just go at the minimum requirements for the course. We are targeting for the maximum grade and have a early deadline to complete the project a month in advance to others. Communication is done via Microsoft Teams. Meeting once or twice a week, active communication via Teams and Discord/WhatsApp direct messages.
 
 
 # Definition of Done
