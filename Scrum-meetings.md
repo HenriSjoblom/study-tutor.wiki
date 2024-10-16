@@ -18,55 +18,72 @@ Every week has a sprint. We have allocated tasks in Projects section for the spr
 ## Sprint 8
 
 
-wip
-
 
 ## Sprint 7
 
-wip
 
 
 ## Sprint 6
 
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+6%22)
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+6%22)
 
 ### Meeting Friday, 11.10.2024
+Meeting at 16-18
 
 - Improve UI and UX of flash cards history
 - Flash card stats are now saved in database
 - Discussions about project deadline
 - Discussions of the chat feature and settings page
-
+- Code review, merged latest pull requests
 
 ### Meeting Tuesday, 8.10.2024
+Meeting at 11-13
 
 - Product demonstration
 - Discussions about project deadline
+- Improved history UI and UX, you can now play old cards, view their timestamp, delete them etc.
 - Meeting will be now on Fridays due to work
+
 
 
 ## Sprint 5
 
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+5%22)
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+5%22)
 
 ### Meeting Tuesday, 1.10.2024
+Meeting at 10-11
+
+- Discussed chat page, set requirements and limitations
+- Code review, merged latest pull requests
+
 
 
 ## Sprint 4
 
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+4%22)
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+4%22)
+
+### Meeting Thursday, 26.9.2024
+Meeting at 10-11
+
+- Fixed issues with OpenAI API returning invalid data
+- Went through issues
+- Code review, merged latest pull requests
 
 ### Meeting Tuesday, 24.9.2024
+Meeting at 10-12
 
+- Discuss and fix issues with the OpenAI API responses
+- Fix issues with Supabase Auth and other misc bugs
 - Start working on chat page
 - Start work on dashboard when logged in
 - Show history of cards on flash cards page
-- Fix bugs
+- Code review, merged latest pull requests
+
 
 
 ## Sprint 3
 
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+3%22)
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+3%22)
 
 ### Meeting Tuesday, 17.9.2024
 Meeting at 10-14
@@ -77,18 +94,22 @@ Meeting at 10-14
 - Improve flashcard UI
 - Connect flashcard frontend to backend
 - Init Husky
+- Code review, merged latest pull requests
+
 
 
 ## Sprint 2
 
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+2%22)
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+2%22)
 
 ### Meeting Thursday, 12.9.2024
 Meeting at 11-12
 
 - Troubleshoot issues together
 - Discuss frontend UI libraries
-
+- Finish basic version of Supabase Auth with registering and logging in
+- Discuss API routes
+- Code review, merged latest pull requests
 
 ### Meeting Tuesday, 10.9.2024
 Meeting at 10-14
@@ -103,7 +124,7 @@ Meeting at 10-14
 
 ## Sprint 1
 
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+1%22)
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+1%22)
 
 ### Meeting Wednesday, 4.9.2024
 Meeting at 10-13
@@ -112,7 +133,6 @@ Meeting at 10-13
 - Setup GitHub repo, Wiki, Projects
 - Started working on first tasks
 - Create OpenAI account, get API key
-
 
 ### Meeting Tuesday, 3.9.2024
 Meeting at 11-14
