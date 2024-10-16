@@ -40,4 +40,4 @@ TBD
 
 ## Live deployment
 
-You can checkout the app at XXXXXXXXXXXXXX :)
+You can checkout the app at XXXXXXXXXXXXXX :) Links to other pages on sidebar!
