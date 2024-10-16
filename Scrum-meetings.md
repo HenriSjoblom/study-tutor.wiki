@@ -42,5 +42,19 @@ wip
 
 ## Sprint 1
 
-wip
+[Link to Projects](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprints+1%22)
+
+### Meeting Wednesday, 3.9.2024
+
+- Decided technologies
+- Setup GitHub repo, Wiki, Projects
+- Started working on first tasks
+
+
+### Meeting Tuesday, 2.9.2024
+
+- Formed teams
+- Setup communication
+- Brainstormed and decided project idea
+- Discussed technologies
 
