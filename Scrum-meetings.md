@@ -21,6 +21,20 @@ Every week has a sprint. We have allocated tasks in Projects section for the spr
 
 ## Sprint 7
 
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+7%22)
+
+### Meeting Friday, 18.10.2024
+Meeting at 16-18
+
+- Part 1 of documentation has been completed
+- Chat page finished
+- Settings page finished
+- Discussed the future of the project
+- Initial discussions about hosting
+- Code review, merged latest pull requests
+
+**Retrospective**: Due to surprisingly large amount of required documentation, the task was split in two parts for two sprints. Chat page has been finished, also settings page. Everything is still on schedule for early completion, thanks to motivated team.
+
 
 
 ## Sprint 6
@@ -36,6 +50,9 @@ Meeting at 16-18
 - Discussions of the chat feature and settings page
 - Code review, merged latest pull requests
 
+**Retrospective**: In flash cards, there are no longer any hardcoded dummy data, everything is fetched from Supabase. In future, meetings will be on Fridays due to one member's work schedule conflicting with early Tuesday meetings.
+
+
 ### Meeting Tuesday, 8.10.2024
 Meeting at 11-13
 
@@ -44,6 +61,9 @@ Meeting at 11-13
 - Improved history UI and UX, you can now play old cards, view their timestamp, delete them etc.
 - Meeting will be now on Fridays due to work
 
+**Retrospective**: Demonstration went well. Sadly due to merge issues, the final history -component was just unable to get in time to the demo. Project deadline decided, 12.11.2024. Over a month in advance due to the motivation of the team, and one member graduating earlier. New meeting in three days.
+
+
 
 
 ## Sprint 5
@@ -51,10 +71,13 @@ Meeting at 11-13
 [Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+5%22)
 
 ### Meeting Tuesday, 1.10.2024
-Meeting at 10-11
+Meeting at 8-9
 
 - Discussed chat page, set requirements and limitations
 - Code review, merged latest pull requests
+
+**Retrospective**: Shorter meeting this week, everybody knows what to do. History -component on flash cards is about to be finished.
+
 
 
 
@@ -69,15 +92,19 @@ Meeting at 10-11
 - Went through issues
 - Code review, merged latest pull requests
 
+**Retrospective**: No major issues, just OpenAI API being OpenAI API. Everybody is extremely motived to get this project on time. The project may finish early on this pace.
+
+
 ### Meeting Tuesday, 24.9.2024
 Meeting at 10-12
 
 - Discuss and fix issues with the OpenAI API responses
-- Fix issues with Supabase Auth and other misc bugs
 - Start working on chat page
 - Start work on dashboard when logged in
 - Show history of cards on flash cards page
 - Code review, merged latest pull requests
+
+**Retrospective**: History on flash cards -page has been connected to backend. New meeting in two days.
 
 
 
@@ -96,7 +123,7 @@ Meeting at 10-14
 - Init Husky
 - Code review, merged latest pull requests
 
-
+**Retrospective**: First version of flash cards front page has been finished. OpenAI responses are now saved in database and linked to an user. Some new technologies have been brought in, like Husky for pre-commit tests.
 
 ## Sprint 2
 
@@ -108,10 +135,11 @@ Meeting at 11-12
 - Troubleshoot issues together
 - Discuss frontend UI libraries
 - Finish basic version of Supabase Auth with registering and logging in
-- Discuss API routes
+- Finish basic version of connecting to OpenAI API
 - Code review, merged latest pull requests
 
-**Retrospective**: Some issues with Supabase due to being a new technology to everyone. Meeting in two days to share progress of assigned tasks.
+**Retrospective**: Most Supabase issues solved and authentication works. Connection has been established to OpenAI's API. Project is on schedule.
+
 
 ### Meeting Tuesday, 10.9.2024
 Meeting at 10-14
@@ -139,6 +167,7 @@ Meeting at 10-13
 - Create OpenAI account, get API key
 
 **Retrospective**: No issues, since Next.js is unfamiliar to Niko and Henri the start might be a bit slow but it's perfectly fine.
+
 
 ### Meeting Tuesday, 3.9.2024
 Meeting at 11-14
