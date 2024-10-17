@@ -111,6 +111,8 @@ Meeting at 11-12
 - Discuss API routes
 - Code review, merged latest pull requests
 
+**Retrospective**: Some issues with Supabase due to being a new technology to everyone. Meeting in two days to share progress of assigned tasks.
+
 ### Meeting Tuesday, 10.9.2024
 Meeting at 10-14
 
@@ -119,6 +121,8 @@ Meeting at 10-14
 - Create landing page
 - Create logging in & registering page
 - Start working on API route for OpenAI communication
+
+**Retrospective**: Some issues with Supabase due to being a new technology to everyone. Meeting in two days to share progress of assigned tasks.
 
 
 
@@ -134,6 +138,8 @@ Meeting at 10-13
 - Started working on first tasks
 - Create OpenAI account, get API key
 
+**Retrospective**: No issues, since Next.js is unfamiliar to Niko and Henri the start might be a bit slow but it's perfectly fine.
+
 ### Meeting Tuesday, 3.9.2024
 Meeting at 11-14
 
@@ -142,3 +148,4 @@ Meeting at 11-14
 - Brainstormed and decided project idea
 - Discussed technologies
 
+**Retrospective**: Project started with no issues, everyone is motivated. Meeting in two days discussing more details.
