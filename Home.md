@@ -33,41 +33,6 @@ In addition to these, it's important everybody has learned something new since t
 - Final product is publicly available to everyone
 
 
-
-## Running the app
-
-Requirements:
-- VS Code or similiar text editor / IDE
-- Node.js / NPM
-- Supabase account
-- OpenAI API key
-
-
-### Development
-
-First install the node_modules and run the application in development mode:
-
-1. `npm i`
-2. Setup `.env.local` values based on `.env.example`
-3. `npm run dev`
-
-
-### Production
-
-First install the node_modules, then build the application and finally start it:
-
-1. `npm i`
-2. Setup `.env.local` values based on `.env.example`
-3. `npm run build`
-4. `npm run start`
-
-
-### Tests
-
-TBD
-
-
-
 ## Live deployment
 
 You can checkout the app at XXXXXXXXXXXXXX :) Links to other pages on sidebar!
