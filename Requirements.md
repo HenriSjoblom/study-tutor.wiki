@@ -13,6 +13,9 @@ See here: https://github.com/kristianka/studytutor/wiki/Technologies
 # Functional requirements
 
 
+TBD
+
+
 # Non-functional requirements
 
 ## Laws and GDPR
