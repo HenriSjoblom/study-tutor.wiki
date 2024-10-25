@@ -15,6 +15,23 @@ See here: https://github.com/kristianka/studytutor/wiki/Technologies
 
 # Non-functional requirements
 
+## Laws and GDPR
+
+If this project were to be released for public for real and for commercial use, we would need to create privacy policies and terms of service. At the moment we collect the following data strictly for critical app functionality:
+
+- User email
+- User password (hashed)
+- User's created cards
+- User's history of played cards etc. stats
+- User's chat history with the chat bot
+
+None of the data collected are sold to third-parties and will be handled with proper care. We cannot guarantee this for third-party services we utilise like Supabase and OpenAI API. Supabase's privacy policy can be seen [here](https://supabase.com/privacy), and OpenAI's [here](https://openai.com/policies/eu-privacy-policy/).
+
+
+## Security
+
+All the API routes are secured by HTTPS and can be only accessed by the authorized user. The hosting server and databases will be only accessable to developers. Users can delete all of their data from our system if they wish.
+
 
 # Interfaces
 
