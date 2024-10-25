@@ -9,7 +9,8 @@ Main branch is secured and cannot be pushed to directly. Every change has to go 
 
 We will use GitHub Wiki (the thing you are reading now) for through documentation of the project and meetings. The team will also utilise GitHub issues and GitHub Projects for project managing. GitHub Discussions offers a Kanban board, where a team member can create cards and assign them. Transparency between team members is critical. The project will fail if a team member over-promises and under-delivers. It is preferred to under-promise and over-deliver. Stuff happens in real life, delays are expected and perfectly fine.
 
-Project leader is Kristian Kähkönen. Project leader's responsibility is to make the project a success. These include managing weekly meetings, helping with issues know what everybody is doing and when and et cetera. Project leader manages the Kanban board and Wiki and also gives constructive feedback during code review and suggests improvements.
+Project leader is Kristian Kähkönen and Product owner is Henri Sjöblom.  Project leader's responsibility is to make the project a success. These include managing weekly meetings, helping with issues know what everybody is doing and when and et cetera. Project leader manages the Kanban board and Wiki and also gives constructive feedback during code review and suggests improvements.
+
 
 Definition of success, final product:
 - Has minimal bugs
