@@ -17,3 +17,12 @@ See here: https://github.com/kristianka/studytutor/wiki/Technologies
 
 
 # Interfaces
+
+## OpenAI ChatGPT API
+
+Used for creating flashcards and the chat page functionality. Results are parsed in the frontend to valid JSON, since the API is still in very early days. 
+
+## Supabase API
+
+Used for multiple purposes: authentication and authorization, plus database. Backbone of the app. Supabase eases the development a lot for the authentication system, since Supabase handles password reset emails, so we don't need to create our own SMTP client, like with SendGrid.
+
