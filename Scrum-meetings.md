@@ -17,6 +17,19 @@ Every week has a sprint. We have allocated tasks in Projects section for the spr
 
 ## Sprint 8
 
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+8%22)
+
+### Meeting Friday, 18.10.2024
+Meeting at 16-18
+
+- Part 2 of the documentation has been completed
+- Chat page now saves to Supabase instead of localStorage
+- You can now change your email and password
+- Code review, merged latest pull requests
+
+
+**Retrospective**: There were some issues with the chat page and profile pic upload. Next week will have two meetings, on Tuesday and on Friday. On Tuesday we will fix these issues if they still exist.
+
 
 
 ## Sprint 7
@@ -27,8 +40,8 @@ Every week has a sprint. We have allocated tasks in Projects section for the spr
 Meeting at 16-18
 
 - Part 1 of documentation has been completed
-- Chat page finished
-- Settings page finished
+- Chat page mostly finished
+- Settings page mostly finished
 - Discussed the future of the project
 - Initial discussions about hosting
 - Code review, merged latest pull requests
