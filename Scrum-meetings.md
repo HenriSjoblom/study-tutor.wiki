@@ -13,6 +13,25 @@ Every week has a sprint. We have allocated tasks in Projects section for the spr
 
 ## Sprint 9
 
+### Meeting Tuesday, 1.11.2024
+Meeting at 16-18
+
+- TBA
+
+
+### Meeting Tuesday, 29.10.2024
+Meeting at 15-16
+
+- Major improvements have been made to flashcards, like added animations
+- Streak is no longer hard coded
+- Final improvements to chat page
+- Final improvements to changing default amount of cards and default difficulty
+- Discussed remaining tasks
+- Code review, merged latest pull requests
+
+
+**Retrospective**: Great progress. Major improvements to flash cards, which add a more "native" feeling to the app. Next meeting on Friday, chat page and settings should be done by then. 
+
 
 
 ## Sprint 8
