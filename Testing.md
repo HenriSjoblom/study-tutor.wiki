@@ -48,5 +48,25 @@ Create requests using Hoppscotch / Postman or alternative app
 User can only access their own information
 
 
+## Test case 3
+
+Chat Page
+
+### Description
+
+- Verify the Chat page loads correctly.
+- Verify that a new thread can be created and a message can be sent.
+- Verify that a thread can be deleted.
+
+### Steps to perform
+
+- Automated using Playwright.
+
+### Expected result
+
+All cases in the description happen.
+
+
+
 
 
