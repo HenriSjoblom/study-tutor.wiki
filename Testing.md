@@ -9,7 +9,7 @@ Before creating a PR, the app will be tested manually and automatically before m
 - Hoppscotch and Postman.
 
 
-# Manual test cases
+# Test cases
 
 ## Test case 1
 
@@ -17,17 +17,18 @@ Authentication and authorization
 
 ### Description
 
-- errors are displayed when logging in / creating a new user
-- validation works
-- user is redirected to logging in if enters a page that needs authorization
+- Errors are displayed when logging in / creating a new user
+- Validation works
+- User is redirected to logging in if enters a page that needs authorization
 
 ### Steps to perform
 
-- Can be mostly automated using Playwright
+- Automated using Playwright.
 
 ### Expected result
 
-All mentioned cases in description happen
+All cases in the description happen.
+
 
 
 ## Test case 2
@@ -66,6 +67,28 @@ Chat Page
 
 All cases in the description happen.
 
+
+
+## Test case 4
+
+Flash cards
+
+### Description
+
+- Creating new flashcards work
+- Flash cards can be played
+- Results are saved in db
+- History shows created flashcard
+- Flash card can be played from history
+- History can be deleted
+
+### Steps to perform
+
+- Automated using Playwright.
+
+### Expected result
+
+All cases in the description happen.
 
 
 
