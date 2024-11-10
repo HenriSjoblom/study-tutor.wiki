@@ -14,9 +14,9 @@ Our application uses an architecture that relies on [Next.js ](https://next.js/)
                        |     Next.js Backend     | <------>   | Supabase |
                        |  (Server-Side + API)    |            | (DB/Auth)|
                        +-------------------------+            +----------+
-                                ^
-                                |
-                                v
+                                     ^
+                                     |
+                                     v
                        +-------------------------+
                        |       OpenAI API        |
                        |        (External)       |
