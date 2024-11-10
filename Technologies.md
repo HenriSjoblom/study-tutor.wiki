@@ -3,7 +3,7 @@
 - Next.js
 - TailwindCSS
 - Supabase
-- OpenAI API (ChatGPT)
+- OpenAI API (GPT-4)
 
 
 # Reasons for these technologies
@@ -28,4 +28,4 @@ Supabase is a popular opensource alternative to Google's firebase. We chose Supa
 
 ## OpenAI API
 
-OpenAI's ChatGPT seems to be the standard AI assistant at the moment, so we chose it. The developer experience has a lot of to improve, for example the requests are not always returned as JSON which can break a lot of stuff. But the pricing is extremely affordable, as of writing this we have used hundreds of requests but have been billed only under 0,10 €.
+OpenAI's GPT models seems to be the standard for large language models used in AI assistants, which is why we chose them. The developer experience has a lot of to improve, for example the requests are not always returned as JSON which can break a lot of stuff. Despite this, the pricing is affordable, and the model's capabilities are well-suited to our project.
