@@ -92,4 +92,24 @@ All cases in the description happen.
 
 
 
+## Test case 5
+
+Settings Page
+
+### Description
+
+- Verify name and email can be updated
+- Verify password can be changed
+- Verify default cards settings can be uptaded
+
+### Steps to perform
+
+- Automated using Playwright.
+
+### Expected result
+
+All cases in the description happen.
+
+
+
 
