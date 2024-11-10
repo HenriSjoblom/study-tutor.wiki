@@ -2,10 +2,10 @@
 
 Our application uses an architecture that relies on [Next.js ](https://next.js/)for both frontend and backend development. Supabase is used for authentication and database services, and the OpenAI API provides AI functionalities.
 
-
+```
 +------------+                +-----------------+
 |   Client   |  <---------->  |     Next.js     |
-| (Browser)  |                |  (Front-End)    |
+| (Browser)  |                |  (Client-Side)  |
 +------------+                +-----------------+
                                 |       |
                                 v       v
@@ -19,6 +19,7 @@ Our application uses an architecture that relies on [Next.js ](https://next.js/)
                        |       OpenAI API        |
                        |        (External)       |
                        +-------------------------+
+```
 
 
 
