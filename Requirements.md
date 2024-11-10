@@ -38,9 +38,9 @@ All the API routes are secured by HTTPS and can be only accessed by the authoriz
 
 # Interfaces
 
-## OpenAI ChatGPT API
+## OpenAI API (GPT-4)
 
-Used for creating flashcards and the chat page functionality. Results are parsed in the frontend to valid JSON, since the API is still in very early days. 
+Used for creating flashcards and the chat page functionality. Results are parsed in the frontend to valid JSON, since the assitstant API is still in very early days. 
 
 ## Supabase API
 
