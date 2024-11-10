@@ -5,20 +5,23 @@ Our application uses an architecture that relies on [Next.js ](https://next.js/)
 ```
 +------------+                +-----------------+
 |   Client   |  <---------->  |     Next.js     |
-| (Browser)  |                |  (Client-Side)  |
+| (Browser)  |                |   Front-End     |
 +------------+                +-----------------+
-                                |       |
-                                v       v
+                                      ^
+                                      |
+                                      v
                        +-------------------------+            +----------+
-                       |     Next.js Server      |  <------>  | Supabase |
+                       |     Next.js Backend     | <------>   | Supabase |
                        |  (Server-Side + API)    |            | (DB/Auth)|
                        +-------------------------+            +----------+
+                                ^
                                 |
                                 v
                        +-------------------------+
                        |       OpenAI API        |
                        |        (External)       |
                        +-------------------------+
+
 ```
 
 
