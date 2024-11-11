@@ -9,7 +9,7 @@ Since this a school project, most of these technologies are brand new to most of
 Next.js is a modern full stack framework for React and is gaining popularity at a fast pace. The developer experience is great, for example routing has been made really easy. You just need to create a folder for the route and that's it. No hardcoding routes to `App.tsx` like with React Router.
 ## TailwindCSS
 Tailwind allows you two write CSS to the component's `className`, which makes coding styles more convenient. This style is called inline CSS. Tailwind has a lot of third-party libraries, like Shadcn that is used in some places. Tailwind offers an excellent documentation on their site which also creates a great developer experience.
-## Typescript
+## TypeScript
 We used TypeScript in our project to enhance code quality and maintainability by providing static typing. TypeScript helps us catch errors early and makes our code more robust and easier to manage.
 
 # Backend
