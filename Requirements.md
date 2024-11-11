@@ -12,13 +12,20 @@ Study Chat: An AI chatbot that answers study related questions, provides explana
 
 ## Who It's For:
 
-While our main focus is on students, StudyTutor is designed for learners of all ages and anyone who wants to learn new things.
+While our main focus is on students, Study Tutor is designed for learners of all ages and anyone who wants to learn new things.
 
 
 
 # Technical requirements
 
-See here: https://github.com/kristianka/studytutor/wiki/Technologies
+Our main technologies are:
+ - Next.js
+ - Tailwind CSS
+ - Supabase
+ - Open AI API
+
+For more details, visit our [Technologies](https://github.com/kristianka/studytutor/wiki/Technologies) page.
+
 
 
 # Functional requirements
