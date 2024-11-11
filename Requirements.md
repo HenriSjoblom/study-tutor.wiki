@@ -30,14 +30,22 @@ For more details, visit our [Technologies](https://github.com/kristianka/studytu
 
 # Functional requirements
 
+### Feature 1 – Landing Page
+- Description: The application's front page. It offers login and sign-up options, and displays information about the application.
+- Size: L
+- Acceptance Test:
+  - Provides login and sign-up options.
+  - Displays application information clearly.
+- Link to issues: [#17](https://github.com/kristianka/studytutor/issues/5), [#81](https://github.com/kristianka/studytutor/issues/22)
 
-### Feature 1 - Chat Page
+### Feature 2 - Chat Page
 - Description: Chat that allows users to talk with an AI. It can be used to ask questions and get answers to small problems related to studying.
 - Size: XL
-- Acceptance test: The chat functions as intended. This means that the user can send messages, message history is retrieved successfully, create new threads and delete existing threads.
-- Issue: https://github.com/kristianka/studytutor/issues/47
+- Acceptance test: 
+  - The chat functions as intended. This means that the user can send messages, message history is retrieved successfully, create new threads and delete existing threads.
+- Link to issue: [#47](https://github.com/kristianka/studytutor/issues/47)
 
-### Feature 2 - Flash cards home
+### Feature 3 - Flash cards home
 -	Description: Flash cards frontpage
 -	Size: XL
 -	Rough designs: (image below)
@@ -50,7 +58,7 @@ For more details, visit our [Technologies](https://github.com/kristianka/studytu
 ![377238918-d253020a-4f53-4cab-839d-56a68e9ab3d5](https://github.com/user-attachments/assets/a8887416-d35c-4ff8-927e-166663d8d2e5)
 
 
-### Feature 3 - Flash cards playing
+### Feature 4 - Flash cards playing
 -	Description: Flash cards playing
 -	Size: XL
 -	Rough designs: (image below)
@@ -62,6 +70,16 @@ For more details, visit our [Technologies](https://github.com/kristianka/studytu
 -	Link to issues: [#48](https://github.com/kristianka/studytutor/issues/48), [#67](https://github.com/kristianka/studytutor/issues/67)
 
 ![image](https://github.com/user-attachments/assets/ca3bea6d-2fc8-4096-bf08-9e3294b2429b)
+
+Feature 4 – Settings Page
+-	Description: User’s settings page. Displays the user profile and allows users to change personal information, password, and default flashcards.
+-	Size: L
+-	Acceptance Test:
+  - Allows users to update personal information.
+  - Provides options to change the password.
+  - Allows setting default flashcards.
+  - Displays user profile information clearly.
+- Link to issue: [#47](https://github.com/kristianka/studytutor/issues/41), [#82](https://github.com/kristianka/studytutor/issues/82)
 
 
 
