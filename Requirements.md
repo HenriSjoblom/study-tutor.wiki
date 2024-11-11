@@ -1,8 +1,8 @@
 # General information
 
-StudyTutor is a web app designed to help students learn better. StudyTutor combines modern web technology with Open AI assistant to create an easy-to-use study platform.
+StudyTutor is a web app designed to help students learn better. Study Tutor combines modern web technology with Open AI assistant to create an easy-to-use study platform.
 
-Features:
+##Features:
 
 Dashboard: A personalized area where users can track their learning progress and access study resources.
 
@@ -10,7 +10,7 @@ Flashcards: AI-generated questions tailored to personalized learning. The cards 
 
 Study Chat: An AI chatbot that answers study related questions, provides explanations, and offers study tips.
 
-Who It's For:
+##Who It's For:
 
 While our main focus is on students, StudyTutor is designed for learners of all ages and anyone who wants to learn new things.
 
