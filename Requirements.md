@@ -18,7 +18,7 @@ While our main focus is on students, Study Tutor is designed for learners of all
 
 # Technical requirements
 
-Our main technologies are:
+Main technologies are:
  - Next.js
  - Tailwind CSS
  - Supabase
@@ -57,6 +57,6 @@ All the API routes are secured by HTTPS and can be only accessed by the authoriz
 # Interfaces
 
 This application is connecting to Supabase and Open AI API.
-For more details, visit our [Technologies](https://github.com/kristianka/studytutor/wiki/Technologies) page.
+For more details, visit [Technologies](https://github.com/kristianka/studytutor/wiki/Technologies) page.
 
 
