@@ -1,8 +1,8 @@
 # General information
 
-StudyTutor is a web app designed to help students learn better. Study Tutor combines modern web technology with Open AI assistant to create an easy-to-use study platform.
+Study Tutor is a web app designed to help students learn better. Study Tutor combines modern web technology with Open AI assistant to create an easy-to-use study platform.
 
-## Features:
+## Features
 
 Dashboard: A personalized area where users can track their learning progress and access study resources.
 
@@ -10,7 +10,7 @@ Flashcards: AI-generated questions tailored to personalized learning. The cards 
 
 Study Chat: An AI chatbot that answers study related questions, provides explanations, and offers study tips.
 
-## Who It's For:
+## Who It's For
 
 While our main focus is on students, Study Tutor is designed for learners of all ages and anyone who wants to learn new things.
 
@@ -56,11 +56,7 @@ All the API routes are secured by HTTPS and can be only accessed by the authoriz
 
 # Interfaces
 
-## OpenAI API (GPT-4)
+This application is connecting to Supabase and Open AI API.
+For more details, visit our [Technologies](https://github.com/kristianka/studytutor/wiki/Technologies) page.
 
-Used for creating flashcards and the chat page functionality. Results are parsed in the frontend to valid JSON, since the assitstant API is still in very early days. 
-
-## Supabase API
-
-Used for multiple purposes: authentication and authorization, plus database. Backbone of the app. Supabase eases the development a lot for the authentication system, since Supabase handles password reset emails, so we don't need to create our own SMTP client, like with SendGrid.
 
