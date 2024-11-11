@@ -82,6 +82,25 @@ Feature 4 – Settings Page
 - Link to issue: [#47](https://github.com/kristianka/studytutor/issues/41), [#82](https://github.com/kristianka/studytutor/issues/82)
 
 
+### Feature 6 - Signing in
+-	Description: User can login
+-	Size: M
+-	Acceptance test:
+     -	User can sign in with no issues
+     -	Proper errors are shown if credentials are invalid
+-	Link to issues: [#12](https://github.com/kristianka/studytutor/issues/12), [#25](https://github.com/kristianka/studytutor/issues/25)
+
+
+### Feature 7 - Creating a user
+-	Description: User can register
+-	Size: L
+-	Acceptance test:
+     -	User can register with no issues
+     -	Proper errors are shown if credentials are invalid, for example invalid email or too short password
+-	Link to issues: [#12](https://github.com/kristianka/studytutor/issues/12), [#25](https://github.com/kristianka/studytutor/issues/25)
+
+
+
 
 # Non-functional requirements
 
