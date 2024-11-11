@@ -10,7 +10,7 @@ Flashcards: AI-generated questions tailored to personalized learning. The cards 
 
 Study Chat: An AI chatbot that answers study related questions, provides explanations, and offers study tips.
 
-## Who It's For
+## Who it is For
 
 While our main focus is on students, Study Tutor is designed for learners of all ages and anyone who wants to learn new things.
 
@@ -20,6 +20,7 @@ While our main focus is on students, Study Tutor is designed for learners of all
 
 Main technologies are:
  - Next.js
+ - TypeScript
  - Tailwind CSS
  - Supabase
  - Open AI API
