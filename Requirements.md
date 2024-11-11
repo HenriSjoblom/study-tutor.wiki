@@ -31,11 +31,38 @@ For more details, visit our [Technologies](https://github.com/kristianka/studytu
 # Functional requirements
 
 
-Feature / Chat Page
+### Feature 1 - Chat Page
 - Description: Chat that allows users to talk with an AI. It can be used to ask questions and get answers to small problems related to studying.
 - Size: XL
 - Acceptance test: The chat functions as intended. This means that the user can send messages, message history is retrieved successfully, create new threads and delete existing threads.
 - Issue: https://github.com/kristianka/studytutor/issues/47
+
+### Feature 2 - Flash cards home
+-	Description: Flash cards frontpage
+-	Size: XL
+-	Rough designs: (image below)
+-	Acceptance test:
+     -	Creating new flashcards work with different settings
+     -	History is loaded properly
+     -	You can delete cards from history
+-	Link to issues: [#5](https://github.com/kristianka/studytutor/issues/5), [#22](https://github.com/kristianka/studytutor/issues/22), [#32](https://github.com/kristianka/studytutor/issues/32)
+
+![377238918-d253020a-4f53-4cab-839d-56a68e9ab3d5](https://github.com/user-attachments/assets/a8887416-d35c-4ff8-927e-166663d8d2e5)
+
+
+### Feature 3 - Flash cards playing
+-	Description: Flash cards playing
+-	Size: XL
+-	Rough designs: (image below)
+-	Acceptance test:
+     -	Cards respect given settings
+     -	Are loaded correctly
+     -	Playful animations 
+     -	Statistics are shown and saved
+-	Link to issues: [#48](https://github.com/kristianka/studytutor/issues/48), [#67](https://github.com/kristianka/studytutor/issues/67)
+
+![image](https://github.com/user-attachments/assets/ca3bea6d-2fc8-4096-bf08-9e3294b2429b)
+
 
 
 # Non-functional requirements
