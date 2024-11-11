@@ -71,10 +71,20 @@ For more details, visit our [Technologies](https://github.com/kristianka/studytu
 
 ![image](https://github.com/user-attachments/assets/ca3bea6d-2fc8-4096-bf08-9e3294b2429b)
 
-Feature 4 – Settings Page
--	Description: User’s settings page. Displays the user profile and allows users to change personal information, password, and default flashcards.
--	Size: L
--	Acceptance Test:
+### Feature 5 – Dashboard
+- Description: Displays user information about flashcard history and allows the user to start new flashcard or go to the study chat.
+- Size: L
+- Acceptance Test:
+  - Displays flashcard history.
+  - Allows the user to start new flashcards.
+  - Provides access to the study chat.
+- Link to issues: [#36](https://github.com/kristianka/studytutor/issues/36), [#65](https://github.com/kristianka/studytutor/issues/65), [#91](https://github.com/kristianka/studytutor/issues/91)
+
+
+### Feature 6 – Settings Page
+- Description: User’s settings page. Displays the user profile and allows users to change personal information, password, and default flashcards.
+- Size: L
+- Acceptance Test:
   - Allows users to update personal information.
   - Provides options to change the password.
   - Allows setting default flashcards.
@@ -82,7 +92,7 @@ Feature 4 – Settings Page
 - Link to issue: [#47](https://github.com/kristianka/studytutor/issues/41), [#82](https://github.com/kristianka/studytutor/issues/82)
 
 
-### Feature 6 - Signing in
+### Feature 7 - Signing in
 -	Description: User can login
 -	Size: M
 -	Acceptance test:
@@ -91,14 +101,13 @@ Feature 4 – Settings Page
 -	Link to issues: [#12](https://github.com/kristianka/studytutor/issues/12), [#25](https://github.com/kristianka/studytutor/issues/25)
 
 
-### Feature 7 - Creating a user
+### Feature 8 - Creating a user
 -	Description: User can register
 -	Size: L
 -	Acceptance test:
      -	User can register with no issues
      -	Proper errors are shown if credentials are invalid, for example invalid email or too short password
 -	Link to issues: [#12](https://github.com/kristianka/studytutor/issues/12), [#25](https://github.com/kristianka/studytutor/issues/25)
-
 
 
 
