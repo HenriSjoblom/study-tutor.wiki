@@ -5,18 +5,16 @@ Every week has a sprint. We have allocated tasks in Projects section for the spr
 
 # Sprint meetings
 
-## Sprint 12
+
+## Sprint 10 - 11
+Link to cards [(sprint 10)](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+10%22) and [(sprint 11)](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+11%22)
+
 
 ### Meeting Tuesday, 12.11.2024
 Meeting at 10-11
 
 - Presentations!
 - Live demo.
-
-
-## Sprint 11
-
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+9%22)
 
 ### Meeting Tuesday, 11.11.2024
 Meeting at 17-19
@@ -26,11 +24,6 @@ Meeting at 17-19
 - Finish presentation
 - Final code checks
 
-
-## Sprint 10
-
-[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+10%22)
-
 ### Meeting Friday, 8.11.2024
 Meeting at 17-19
 
@@ -39,6 +32,7 @@ Meeting at 17-19
 - Setup test env to Supabase
 - Start PowerPoint presentation and documents
 
+**Retrospective**: Project has been completed one month ahead of schedule. Everyone has been extremely motivated and there were no issues. One slight downer is that the purchased domain cannot be used, since the domain provider requires a "premium package" for allowing to change DNS servers. But documentation, tests and everything is now completed. That's it for this project!
 
 ## Sprint 9
 
@@ -49,6 +43,10 @@ Meeting at 16-18
 
 - Buy domain
 - Start Playwright tests
+- Code review
+- Final plans
+
+**Retrospective**: Mostly just tests left to do and that's it. There were some problems with Supabase test env setup but they were solved. No issues with the project, everything is on schedule.
 
 
 ### Meeting Tuesday, 29.10.2024
@@ -70,7 +68,7 @@ Meeting at 15-16
 
 [Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+8%22)
 
-### Meeting Friday, 18.10.2024
+### Meeting Tuesday, 22.10.2024
 Meeting at 16-18
 
 - Part 2 of the documentation has been completed
