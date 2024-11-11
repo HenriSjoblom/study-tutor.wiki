@@ -5,18 +5,50 @@ Every week has a sprint. We have allocated tasks in Projects section for the spr
 
 # Sprint meetings
 
+## Sprint 12
+
+### Meeting Tuesday, 12.11.2024
+Meeting at 10-11
+
+- Presentations!
+- Live demo.
+
+
 ## Sprint 11
+
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+9%22)
+
+### Meeting Tuesday, 11.11.2024
+Meeting at 17-19
+
+- Finish documentations (Moodle, GitHub Wiki)
+- Finish final Playwright presentations
+- Finish presentation
+- Final code checks
 
 
 ## Sprint 10
 
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+10%22)
+
+### Meeting Friday, 8.11.2024
+Meeting at 17-19
+
+- Finish hosting on Vercel
+- Playwright tests all almost ready
+- Setup test env to Supabase
+- Start PowerPoint presentation and documents
+
 
 ## Sprint 9
+
+[Link to cards](https://github.com/users/kristianka/projects/5/views/1?filterQuery=sprint%3A%22Sprint+9%22)
 
 ### Meeting Tuesday, 1.11.2024
 Meeting at 16-18
 
-- TBA
+- Buy domain
+- Start Playwright tests
 
 
 ### Meeting Tuesday, 29.10.2024
