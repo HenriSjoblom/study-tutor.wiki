@@ -31,7 +31,11 @@ For more details, visit our [Technologies](https://github.com/kristianka/studytu
 # Functional requirements
 
 
-TBD
+Feature / Chat Page
+- Description: Chat that allows users to talk with an AI. It can be used to ask questions and get answers to small problems related to studying.
+- Size: XL
+- Acceptance test: The chat functions as intended. This means that the user can send messages, message history is retrieved successfully, create new threads and delete existing threads.
+- Issue: https://github.com/kristianka/studytutor/issues/47
 
 
 # Non-functional requirements
