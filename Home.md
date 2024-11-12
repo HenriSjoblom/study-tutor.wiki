@@ -1,6 +1,6 @@
 # Project info
 
-Study tutor is a software for students and everyone who wants to learn new skills and keep track of the progress! Live at XXXXXX. Made by [@HenriSjoblom](https://github.com/HenriSjoblom), [@kristianka](https://github.com/kristianka) and [@Zennrr](https://github.com/Zennrr)!
+Study tutor is a software for students and everyone who wants to learn new skills and keep track of the progress! Live at [Study Tutor](https://studytutor.vercel.app). Made by [@HenriSjoblom](https://github.com/HenriSjoblom), [@kristianka](https://github.com/kristianka) and [@Zennrr](https://github.com/Zennrr)!
 
 
 # Ways of working
@@ -35,4 +35,4 @@ In addition to these, it's important everybody has learned something new since t
 
 ## Live deployment
 
-You can checkout the app at XXXXXXXXXXXXXX :) Links to other pages on sidebar!
+You can checkout the app at [Study Tutor](https://studytutor.vercel.app) :) Links to other pages on sidebar!
