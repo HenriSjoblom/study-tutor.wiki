@@ -38,19 +38,22 @@ The design language that is targeted is modern and a little minimalist. To faste
 
 ![landing_page](https://github.com/user-attachments/assets/a7fa1398-8cda-4770-98fb-26c51a6b81e2)
 
-## Login and register
 
-![login](https://github.com/user-attachments/assets/f200e7f7-8c83-4738-8a26-b55fd7f8d217)
+## Register
 
 ![register](https://github.com/user-attachments/assets/3bc37244-e723-4807-bf40-b436d49102db)
 
+## Login
+
+![login](https://github.com/user-attachments/assets/f200e7f7-8c83-4738-8a26-b55fd7f8d217)
+
 ## Dashboard
 
-## Flash cards front page
+![dashboard](https://github.com/user-attachments/assets/575b2230-f1a5-42a7-a31d-9b7e17eb421f)
 
+## Flash cards
 
-
-## Flash cards play and finish
+![flashcards](https://github.com/user-attachments/assets/b34b0574-8ff2-497e-ae5e-80efe4254ac3)
 
 ## Settings
 
