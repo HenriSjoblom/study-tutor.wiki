@@ -32,17 +32,27 @@ Provided by Supabase, based on PostgreSQL. Supabase provides an ORM for the code
 
 # User interface
 
-The design language that is targeted is modern that is a little minimalist. To fasten and ease the development, some parts are made with pre-ready components, like from ShadCN. Everything needs to and will scale on mobile and on desktop screens, even on ones with larger PPI.
+The design language that is targeted is modern that is a little minimalist. To fasten and ease the development, some parts are made with pre-ready components, like from ShadCN. Everything needs to scale on mobile and on desktop screens, even on ones with larger PPI.
+
+## Landing Page
+
+![landing_page](https://github.com/user-attachments/assets/a7fa1398-8cda-4770-98fb-26c51a6b81e2)
 
 ## Login and register
 
+![login](https://github.com/user-attachments/assets/f200e7f7-8c83-4738-8a26-b55fd7f8d217)
+
+![register](https://github.com/user-attachments/assets/3bc37244-e723-4807-bf40-b436d49102db)
+
+
 ## Flash cards front page
 
-The final design is mostly the same as in the original plan. Options and History cards were swapped for better UX.
-
-![image](https://github.com/user-attachments/assets/d253020a-4f53-4cab-839d-56a68e9ab3d5)
 
 
 ## Flash cards play and finish
+
+## Settings
+
+![settings](https://github.com/user-attachments/assets/6fee5b57-3c70-4f32-883c-64aca21a7fd4)
 
 
