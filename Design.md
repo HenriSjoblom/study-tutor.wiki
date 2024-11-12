@@ -44,6 +44,7 @@ The design language that is targeted is modern that is a little minimalist. To f
 
 ![register](https://github.com/user-attachments/assets/3bc37244-e723-4807-bf40-b436d49102db)
 
+## Dashboard
 
 ## Flash cards front page
 
