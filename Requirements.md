@@ -4,11 +4,14 @@ Study Tutor is a web app designed to help students learn better. Study Tutor com
 
 ## Features
 
-Dashboard: A personalized area where users can track their learning progress and access study resources.
+### Dashboard 
+A personalized area where users can track their learning progress and access study resources.
 
-Flashcards: AI-generated questions tailored to personalized learning. The cards provide instant feedback, allowing student to learn anytime, anywhere.
+### Flashcards
+AI-generated questions tailored to personalized learning. The cards provide instant feedback, allowing student to learn anytime, anywhere.
 
-Study Chat: An AI chatbot that answers study related questions, provides explanations, and offers study tips.
+### Study Chat
+An AI chatbot that answers study related questions, provides explanations, and offers study tips.
 
 ## Who it is For
 
