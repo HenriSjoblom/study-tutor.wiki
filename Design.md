@@ -32,7 +32,7 @@ Provided by Supabase, based on PostgreSQL. Supabase provides an ORM for the code
 
 # User interface
 
-The design language that is targeted is modern that is a little minimalist. To fasten and ease the development, some parts are made with pre-ready components, like from ShadCN. Everything needs to scale on mobile and on desktop screens, even on ones with larger PPI.
+The design language that is targeted is modern and a little minimalist. To fasten and ease the development, some parts are made with pre-ready components, like from ShadCN. Everything needs to scale on mobile and on desktop screens, even on ones with larger PPI.
 
 ## Landing Page
 
