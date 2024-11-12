@@ -36,8 +36,7 @@ The design language that is targeted is modern and a little minimalist. To faste
 
 ## Landing Page
 
-![landing_page](https://github.com/user-attachments/assets/a7fa1398-8cda-4770-98fb-26c51a6b81e2)
-
+![landing_page](https://github.com/user-attachments/assets/436ce382-5b1b-4065-a7de-0966fa364bcc)
 
 ## Register
 
@@ -57,10 +56,12 @@ The design language that is targeted is modern and a little minimalist. To faste
 
 ## Study Chat
 
-![study_chat](https://github.com/user-attachments/assets/61a5f34b-2b06-4f4d-8f5c-a85ff8987eb1)
+![study_chat](https://github.com/user-attachments/assets/1f95c86c-8220-40db-967d-c4cf9afde0dc)
 
 ## Settings
 
-![settings](https://github.com/user-attachments/assets/6fee5b57-3c70-4f32-883c-64aca21a7fd4)
+![settings](https://github.com/user-attachments/assets/33d47344-4078-4c91-a1e5-ce31e86f4831)
+
+
 
 
