@@ -51,9 +51,13 @@ The design language that is targeted is modern and a little minimalist. To faste
 
 ![dashboard](https://github.com/user-attachments/assets/575b2230-f1a5-42a7-a31d-9b7e17eb421f)
 
-## Flash cards
+## Flashcards
 
 ![flashcards](https://github.com/user-attachments/assets/b34b0574-8ff2-497e-ae5e-80efe4254ac3)
+
+## Study Chat
+
+![study_chat](https://github.com/user-attachments/assets/61a5f34b-2b06-4f4d-8f5c-a85ff8987eb1)
 
 ## Settings
 
