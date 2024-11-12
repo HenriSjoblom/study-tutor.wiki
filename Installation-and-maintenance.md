@@ -38,4 +38,4 @@ There will likely be some issues in the future with the OpenAI library, since it
 
 ## Server
 
-TBD 
+We hosted our application on Vercel. Vercel takes care of all the maintenance, scaling, and performance optimization, so we don't have to worry about it.
